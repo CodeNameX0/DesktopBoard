@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesktopBoard", "DesktopBoard.csproj", "{61A452FD-1F74-C7C5-D057-6068A1AC7AA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61A452FD-1F74-C7C5-D057-6068A1AC7AA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61A452FD-1F74-C7C5-D057-6068A1AC7AA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61A452FD-1F74-C7C5-D057-6068A1AC7AA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61A452FD-1F74-C7C5-D057-6068A1AC7AA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC633B45-4C66-40E2-B4FC-50D2EDDF25DC}
+	EndGlobalSection
+EndGlobal

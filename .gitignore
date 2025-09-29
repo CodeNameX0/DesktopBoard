@@ -1,0 +1,73 @@
+# ---- 기본 .NET / WPF 빌드 산출물 ----
+bin/
+obj/
+
+# 사용자별/머신별 설정
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.csproj.user
+.vs/
+
+# 백업/임시
+*~
+*.tmp
+*.log
+*.cache
+*.bak
+*.swp
+
+# 패키지 / 잠금
+packages/
+*.nupkg
+*.snupkg
+*.lock.json
+
+# 테스트 결과 / 커버리지
+TestResult*/
+coverage*/
+*.coverage
+*.coveragexml
+
+# 퍼블리시 / 배포 산출물
+publish/
+dist/
+artifacts/
+
+# 기타 IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Resharper / 분석 도구
+_ReSharper*/
+*.DotSettings.user
+
+# Generated
+*.g.cs
+*.generated.cs
+
+# Crash / Dump
+*.dmp
+
+# Local secrets (원한다면 .env 사용)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Rider / JetBrains
+/.idea/
+
+# 기타
+*.sqlite
+*.db
